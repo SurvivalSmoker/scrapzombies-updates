@@ -1,0 +1,41 @@
+{
+ "version": "0.1.0",
+ "date": "2026-12-22",
+ "notes": [
+  "Bäume fällen: Hau Stücke aus dem Stamm, bis er kippt, und trag die Stämme zum Sägewerk",
+  "Schutzzone „Lager Rost“ mit zehn Anfängerkisten, in der dir nichts passiert",
+  "Schrottplatz, Tankstelle und Jägerhütte mit besserer Beute und Zombies"
+ ],
+ "size": 16909753,
+ "files": [
+  {
+   "path": "Lizenzen.txt",
+   "sha256": "f711e6551c519fce4cf5e8b1bab529a5d886f56db460b8dda428194467f62f65",
+   "size": 113456,
+   "url": "files/f711e6551c519fce4cf5e8b1bab529a5d886f56db460b8dda428194467f62f65.gz",
+   "download": 30898
+  },
+  {
+   "path": "ScrapZombies.exe",
+   "sha256": "3cd13d6ef5c6f440ed67bca7f95753992d4d26cb80126f680b15121fa8bb3b56",
+   "size": 43741184,
+   "url": "files/3cd13d6ef5c6f440ed67bca7f95753992d4d26cb80126f680b15121fa8bb3b56.gz",
+   "download": 15721306
+  },
+  {
+   "path": "ScrapZombies.pck",
+   "sha256": "696e74cd56e60c9b66caffda1db8b05ea0d26b14804b472a01ae044941a35d5a",
+   "size": 1259068,
+   "url": "files/696e74cd56e60c9b66caffda1db8b05ea0d26b14804b472a01ae044941a35d5a.gz",
+   "download": 1157549
+  }
+ ],
+ "launcher": {
+  "path": "ScrapZombies Launcher.exe",
+  "sha256": "36a887622c5f16d6030c5e7ca14db503b9379bb7a36c90b0ada6654550005ff4",
+  "size": 8174080,
+  "url": "files/36a887622c5f16d6030c5e7ca14db503b9379bb7a36c90b0ada6654550005ff4.gz",
+  "download": 3759878,
+  "version": "1.0.0"
+ }
+}
