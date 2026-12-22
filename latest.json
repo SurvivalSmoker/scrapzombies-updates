@@ -1,13 +1,62 @@
 {
- "version": "0.4.0",
+ "version": "0.5.0",
  "date": "2026-12-22",
  "notes": [
-  "Koop: bis zu 4 Spieler in derselben Welt",
-  "Im Heimnetz automatisch, über das Internet mit einem Code",
-  "Gemeinsam bauen, fahren, kämpfen und einander aufhelfen",
-  "Der Host speichert den Stand aller Mitspieler"
+  "Die große Welt: vier Gebiete, Höhlen, Geschichte, Karte und Logikbauteile",
+  "Eigene Gebiete: Datei in den Ordner legen, und die Welt wächst",
+  "Alter Spielstand geht weiter"
  ],
  "changelog": [
+  {
+   "version": "0.5.0",
+   "title": "Die große Welt",
+   "date": "22.12.2026",
+   "parts": [
+    [
+     "Vier Gebiete statt einem (Phase 5)",
+     [
+      "Schrottwüste im Osten: Flugzeugwrack, Ölfeld, Wagenburg und die Rote Mine.",
+      "Geisterstadt im Westen: Rostheim mit begehbaren Häusern, Hochhaus, Kirche und einem U-Bahn-Schacht.",
+      "Sperrzone im Norden: Schnee, Militärposten, Funkmast und Bunker 7.",
+      "Durch die Berge führen Wege, auf denen auch Fahrzeuge durchkommen.",
+      "Karte mit der Taste M. Neue Gebiete deckst du auf, indem du hingehst."
+     ]
+    ],
+    [
+     "Höhlen und Geschichte",
+     [
+      "Drei unterirdische Orte mit eigenen Bewohnern, besserer Beute und Eisenerz. Lampe mit F nicht vergessen.",
+      "Die Geschichte beginnt am Funkmast in der Sperrzone. Woher kommt der Roststurm, und lässt er sich aufhalten?",
+      "Zehn Notizen sind in der Welt versteckt.",
+      "Am Ende wartet der Koloss."
+     ]
+    ],
+    [
+     "Logik für deine Basis",
+     [
+      "Schalter, Sensor, Logikblock, Lampe, Sirene und Motor-Tor, verbunden mit Kabeln.",
+      "Der Sensor reagiert auf Zombies, auf Spieler oder auf die Nacht. So geht das Tor von allein auf oder die Sirene an.",
+      "Auch der Geschützturm lässt sich schalten.",
+      "Neu zum Herstellen: Stahl, Elektronik und die Stahlaxt."
+     ]
+    ],
+    [
+     "Die Welt selbst erweitern",
+     [
+      "Einstellungen, Eigene Gebiete: Lege eine Gebietsdatei in den Ordner, und die Welt wächst um ein Feld.",
+      "Durchgang, Gelände, Gegner und Karte entstehen von allein. Anleitung und ein Beispiel liegen im Ordner.",
+      "Hat eine Datei einen Fehler, steht dort, in welcher Zeile."
+     ]
+    ],
+    [
+     "Gut zu wissen",
+     [
+      "Dein alter Spielstand geht weiter, deine Basis bleibt stehen.",
+      "Im Koop müssen alle dieselben eigenen Gebiete haben."
+     ]
+    ]
+   ]
+  },
   {
    "version": "0.4.0",
    "title": "Zusammen überleben",
@@ -146,7 +195,7 @@
    ]
   }
  ],
- "size": 28580624,
+ "size": 28700625,
  "files": [
   {
    "path": "Lizenzen.txt",
@@ -164,10 +213,10 @@
   },
   {
    "path": "ScrapZombies.pck",
-   "sha256": "ecc6347fd39b0873cc40b14acf11325474e0a89da2a0c700a53e0bc702be7020",
-   "size": 2073312,
-   "url": "files/ecc6347fd39b0873cc40b14acf11325474e0a89da2a0c700a53e0bc702be7020.gz",
-   "download": 1895500
+   "sha256": "cda3f2caf58f0067423add43c1c88dcc221a1c8071a76b536c8857c2f75724ce",
+   "size": 2212556,
+   "url": "files/cda3f2caf58f0067423add43c1c88dcc221a1c8071a76b536c8857c2f75724ce.gz",
+   "download": 2015501
   }
  ],
  "launcher": {
