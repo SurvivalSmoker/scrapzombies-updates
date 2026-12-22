@@ -1,21 +1,125 @@
 {
- "version": "0.2.0",
+ "version": "0.3.0",
  "date": "2026-12-22",
  "notes": [
-  "Behoben: Die Ansicht lässt sich jetzt mit der Maus drehen",
-  "Behoben: Flackern bei mittlerer und hoher Grafik; Schatten sind jetzt abschaltbar",
-  "Basisbau mit B: Fundamente, Wände, Türen, Treppen, Fallen, Truhe und Bett",
-  "Fahrzeuge aus Einzelteilen bauen und fahren",
-  "Hunger, Durst, Beeren und Herstellen im Inventar"
+  "Baum verschwindet beim Weiterhacken nicht mehr, neuer Axt-Sound",
+  "Roststurm: alle 7 Tage greift nachts eine große Horde an",
+  "Neue Gegner: Renner, Brocken und Spucker",
+  "Armbrust und Geschützturm",
+  "Tastenhilfe unten rechts, Neuigkeiten-Fenster und Admin-Menü mit F1"
  ],
- "size": 27962465,
+ "changelog": [
+  {
+   "version": "0.3.0",
+   "date": "22.12.2026",
+   "title": "Der Roststurm",
+   "parts": [
+    [
+     "Roststurm (Phase 3)",
+     [
+      "In der Nacht von jedem 7. Tag greift ab 21 Uhr eine große Horde in drei Wellen an.",
+      "Rostroter Staubsturm mit Blitz, Donner und Sirene.",
+      "Die Horde lernt: Wehrst du sie auf einer Seite gut ab, kommt sie beim nächsten Mal von woanders. Der Kompass zeigt die Richtung.",
+      "Wer den Sturm übersteht, bekommt Schrott, Schrauben, Draht, Benzin und eine Batterie. Jeder Sturm wird stärker.",
+      "Am Tag des Sturms wirst du um 6, 18 und 20 Uhr gewarnt. Schlafen geht in dieser Nacht nicht."
+     ]
+    ],
+    [
+     "Neue Gegner",
+     [
+      "Renner: schnell, aber schwach.",
+      "Brocken: groß und zäh, schlägt Wände in Stücke.",
+      "Spucker: spuckt aus der Entfernung Säure.",
+      "Nachts sind Zombies schneller, sehen weiter und schleichen sich in kleinen Gruppen an.",
+      "Besiegte Zombies lassen manchmal Material fallen."
+     ]
+    ],
+    [
+     "Waffen und Verteidigung",
+     [
+      "Armbrust (Taste 2) mit Zielen auf der rechten Maustaste. Kopftreffer zählen doppelt.",
+      "Bolzen herstellen: 6 Stück aus 1 Brett und 1 Schrott.",
+      "Geschützturm im Baumenü: mit Bolzen laden, dann schießt er von selbst.",
+      "Beschädigte Bauteile lassen sich mit dem Hammer reparieren: B drücken, Teil ansehen, E."
+     ]
+    ],
+    [
+     "Bedienung",
+     [
+      "Die Tasten stehen jetzt dauerhaft unten rechts und passen sich an. Mit H blendest du sie aus.",
+      "Neuigkeiten-Fenster mit allen Änderungen, im Hauptmenü, in der Pause, bei Updates und im Launcher.",
+      "Admin-Menü mit F1: Gegenstände geben, Zeit stellen, Gegner und Sturm auslösen, fliegen und mehr.",
+      "Oben rechts steht jetzt auch der Tag."
+     ]
+    ],
+    [
+     "Behoben",
+     [
+      "Baum fällen: Wer weiterhackte, während der Baum schon fiel, ließ ihn samt Stämmen verschwinden.",
+      "Baum fällen: Ruckler beim ersten fallenden Baum, weil die Grafik erst dann geladen wurde.",
+      "Bei leerer Ausdauer tat die Axt ohne Hinweis nichts. Jetzt gibt es eine Meldung, und Hacken kostet weniger Kraft.",
+      "Das Spiel schreibt ein Ablaufprotokoll. Damit lässt sich ein Absturz künftig genau nachvollziehen."
+     ]
+    ],
+    [
+     "Geräusche",
+     [
+      "Echte Aufnahmen für Axt, fallende Bäume, Hammer, Säge und Treffer.",
+      "Neue Stimmen für die Zombies."
+     ]
+    ]
+   ]
+  },
+  {
+   "version": "0.2.0",
+   "date": "22.12.2026",
+   "title": "Basis und Fahrzeuge",
+   "parts": [
+    [
+     "Neu",
+     [
+      "Basisbau mit B: Fundamente, Wände, Türen, Decken, Treppen, Stachelfallen, Truhe, Bett und Fackeln. Ohne Halt stürzt alles ein.",
+      "Fahrzeuge aus Einzelteilen bauen und fahren: Rahmen, Motor, Sitz, Räder, Panzerplatten, Rammbock und Scheinwerfer.",
+      "Hunger, Durst, Beeren, Trinken am See und Herstellen im Inventar.",
+      "Mit der Axt gibt es Schrott aus Autowracks und Bretter aus Baumstämmen.",
+      "Beim Tod verlierst du die Hälfte von dem, was du bei dir trägst."
+     ]
+    ],
+    [
+     "Behoben",
+     [
+      "Die Ansicht lässt sich mit der Maus drehen.",
+      "Flackern bei mittlerer und hoher Grafik. Schatten sind abschaltbar."
+     ]
+    ]
+   ]
+  },
+  {
+   "version": "0.1.0",
+   "date": "22.12.2026",
+   "title": "Der Anfang",
+   "parts": [
+    [
+     "Neu",
+     [
+      "Bäume fällen, Stämme tragen und im Sägewerk zersägen.",
+      "Schutzzone Lager Rost mit zehn Anfängerkisten.",
+      "Schrottplatz, Tankstelle, Jägerhütte und See.",
+      "Zombies, Beute, Tag und Nacht.",
+      "Launcher, Setup und automatische Updates."
+     ]
+    ]
+   ]
+  }
+ ],
+ "size": 28525543,
  "files": [
   {
    "path": "Lizenzen.txt",
-   "sha256": "f711e6551c519fce4cf5e8b1bab529a5d886f56db460b8dda428194467f62f65",
-   "size": 113456,
-   "url": "files/f711e6551c519fce4cf5e8b1bab529a5d886f56db460b8dda428194467f62f65.gz",
-   "download": 30898
+   "sha256": "caa324b8e4f493ef2f5b17ad2204f797a892868bf7ac76f28e4ffe9662f7caed",
+   "size": 114053,
+   "url": "files/caa324b8e4f493ef2f5b17ad2204f797a892868bf7ac76f28e4ffe9662f7caed.gz",
+   "download": 31239
   },
   {
    "path": "ScrapZombies.exe",
@@ -26,18 +130,18 @@
   },
   {
    "path": "ScrapZombies.pck",
-   "sha256": "5bdc261096573a009ac9a54cd76214f05c9660725e48ee57d54de0b339227da4",
-   "size": 1363580,
-   "url": "files/5bdc261096573a009ac9a54cd76214f05c9660725e48ee57d54de0b339227da4.gz",
-   "download": 1277682
+   "sha256": "9517972fdc25d05da5b34c720d512e385ef3785547b18d42728e4d57b05c1c75",
+   "size": 2001028,
+   "url": "files/9517972fdc25d05da5b34c720d512e385ef3785547b18d42728e4d57b05c1c75.gz",
+   "download": 1840419
   }
  ],
  "launcher": {
   "path": "ScrapZombies Launcher.exe",
-  "sha256": "36a887622c5f16d6030c5e7ca14db503b9379bb7a36c90b0ada6654550005ff4",
-  "size": 8174080,
-  "url": "files/36a887622c5f16d6030c5e7ca14db503b9379bb7a36c90b0ada6654550005ff4.gz",
-  "download": 3759878,
-  "version": "1.0.0"
+  "sha256": "8c6d74bc59972a8b67b8238ad1a7c97d12aac23e1fdcadde38d4fd7ac9e3c073",
+  "size": 8183808,
+  "url": "files/8c6d74bc59972a8b67b8238ad1a7c97d12aac23e1fdcadde38d4fd7ac9e3c073.gz",
+  "download": 3757924,
+  "version": "1.1.0"
  }
 }
