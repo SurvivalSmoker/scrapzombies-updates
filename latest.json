@@ -1,14 +1,48 @@
 {
- "version": "0.3.0",
+ "version": "0.4.0",
  "date": "2026-12-22",
  "notes": [
-  "Baum verschwindet beim Weiterhacken nicht mehr, neuer Axt-Sound",
-  "Roststurm: alle 7 Tage greift nachts eine große Horde an",
-  "Neue Gegner: Renner, Brocken und Spucker",
-  "Armbrust und Geschützturm",
-  "Tastenhilfe unten rechts, Neuigkeiten-Fenster und Admin-Menü mit F1"
+  "Koop: bis zu 4 Spieler in derselben Welt",
+  "Im Heimnetz automatisch, über das Internet mit einem Code",
+  "Gemeinsam bauen, fahren, kämpfen und einander aufhelfen",
+  "Der Host speichert den Stand aller Mitspieler"
  ],
  "changelog": [
+  {
+   "version": "0.4.0",
+   "title": "Zusammen überleben",
+   "date": "22.12.2026",
+   "parts": [
+    [
+     "Koop für bis zu 4 Spieler (Phase 4)",
+     [
+      "Neuer Knopf im Hauptmenü: Mit Freunden spielen. Auch ein laufendes Spiel lässt sich öffnen: Esc, dann Mitspieler einladen.",
+      "Im selben Heimnetz findet ihr euch von selbst. Über das Internet schickst du deinen Freunden einen Code mit 12 Zeichen.",
+      "Gemeinsam Bäume fällen, bauen, Truhen teilen, kämpfen und Aufgaben erledigen.",
+      "Mitfahren: Jeder weitere Fahrersitz im Fahrzeug ist ein Platz für einen Mitspieler.",
+      "Wer am Boden liegt, dem kann ein Mitspieler aufhelfen: hingehen und E halten. Dann bleibt das ganze Inventar erhalten.",
+      "Der Roststurm wird mit jedem Mitspieler größer, die Beute bekommen alle.",
+      "Schlafen klappt, wenn sich alle hinlegen.",
+      "Chat mit Enter. Namen, Leben und Richtung der anderen siehst du immer.",
+      "Der Host speichert die Welt und den Stand jedes Mitspielers. Wer später wiederkommt, macht dort weiter."
+     ]
+    ],
+    [
+     "Gut zu wissen",
+     [
+      "Alle brauchen dieselbe Version des Spiels.",
+      "Beim ersten Öffnen fragt Windows nach der Firewall. Dort bitte den Zugriff erlauben.",
+      "Das Admin-Menü (F1) hat im Koop nur der Host."
+     ]
+    ],
+    [
+     "Behoben",
+     [
+      "Wer am Steuer stirbt, wacht nicht mehr im Fahrzeug auf."
+     ]
+    ]
+   ]
+  },
   {
    "version": "0.3.0",
    "date": "22.12.2026",
@@ -112,7 +146,7 @@
    ]
   }
  ],
- "size": 28525543,
+ "size": 28580624,
  "files": [
   {
    "path": "Lizenzen.txt",
@@ -130,18 +164,18 @@
   },
   {
    "path": "ScrapZombies.pck",
-   "sha256": "9517972fdc25d05da5b34c720d512e385ef3785547b18d42728e4d57b05c1c75",
-   "size": 2001028,
-   "url": "files/9517972fdc25d05da5b34c720d512e385ef3785547b18d42728e4d57b05c1c75.gz",
-   "download": 1840419
+   "sha256": "ecc6347fd39b0873cc40b14acf11325474e0a89da2a0c700a53e0bc702be7020",
+   "size": 2073312,
+   "url": "files/ecc6347fd39b0873cc40b14acf11325474e0a89da2a0c700a53e0bc702be7020.gz",
+   "download": 1895500
   }
  ],
  "launcher": {
   "path": "ScrapZombies Launcher.exe",
-  "sha256": "8c6d74bc59972a8b67b8238ad1a7c97d12aac23e1fdcadde38d4fd7ac9e3c073",
+  "sha256": "b74416529b0ba18213fd3b761ff2339f6ef470f203aa879c79b00d1f2fd5c77b",
   "size": 8183808,
-  "url": "files/8c6d74bc59972a8b67b8238ad1a7c97d12aac23e1fdcadde38d4fd7ac9e3c073.gz",
-  "download": 3757924,
+  "url": "files/b74416529b0ba18213fd3b761ff2339f6ef470f203aa879c79b00d1f2fd5c77b.gz",
+  "download": 3757936,
   "version": "1.1.0"
  }
 }
