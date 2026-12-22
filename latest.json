@@ -1,12 +1,42 @@
 {
- "version": "0.5.0",
+ "version": "0.6.0",
  "date": "2026-12-22",
  "notes": [
-  "Die große Welt: vier Gebiete, Höhlen, Geschichte, Karte und Logikbauteile",
-  "Eigene Gebiete: Datei in den Ordner legen, und die Welt wächst",
+  "Der neue Look: Bäume, Gras, Boden und Häuser aus echten Fototexturen",
+  "Neue Grafikstufe Ultra",
   "Alter Spielstand geht weiter"
  ],
  "changelog": [
+  {
+   "version": "0.6.0",
+   "title": "Der neue Look",
+   "date": "22.12.2026",
+   "parts": [
+    [
+     "Natur",
+     [
+      "Bäume aus echten Fotos: Nadelzweige, Laub und Rinde statt eckiger Kegel. Fällen geht wie bisher.",
+      "Neues Gras, neue Büsche und Boden aus Fototexturen, auch in Wüste und Schnee.",
+      "Berge, Felsen und Höhlen haben jetzt eine richtige Felsoberfläche."
+     ]
+    ],
+    [
+     "Häuser",
+     [
+      "Fensterrahmen, Glasreste, Fensterläden, Türrahmen, Dachziegel, Regenrinnen und Schornsteine.",
+      "Putz blättert ab, darunter kommen Ziegel zum Vorschein.",
+      "Mehr Einrichtung: Bücher, Flaschen, Matratze, Stuhl und Teppich."
+     ]
+    ],
+    [
+     "Licht",
+     [
+      "Klarere Luft, blauerer Himmel und Wolken, die die Sonne anleuchtet.",
+      "Neue Stufe Ultra in den Einstellungen: Licht prallt von Boden und Wänden ab. Läuft es ruckelig, stell die Grafik eine Stufe niedriger."
+     ]
+    ]
+   ]
+  },
   {
    "version": "0.5.0",
    "title": "Die große Welt",
@@ -195,14 +225,14 @@
    ]
   }
  ],
- "size": 28700625,
+ "size": 69076828,
  "files": [
   {
    "path": "Lizenzen.txt",
-   "sha256": "caa324b8e4f493ef2f5b17ad2204f797a892868bf7ac76f28e4ffe9662f7caed",
-   "size": 114053,
-   "url": "files/caa324b8e4f493ef2f5b17ad2204f797a892868bf7ac76f28e4ffe9662f7caed.gz",
-   "download": 31239
+   "sha256": "8c645dba3ec0a9e116dc2ed2aac458e606614a7defa1bc49442784462ba333e0",
+   "size": 114327,
+   "url": "files/8c645dba3ec0a9e116dc2ed2aac458e606614a7defa1bc49442784462ba333e0.gz",
+   "download": 31388
   },
   {
    "path": "ScrapZombies.exe",
@@ -213,10 +243,10 @@
   },
   {
    "path": "ScrapZombies.pck",
-   "sha256": "cda3f2caf58f0067423add43c1c88dcc221a1c8071a76b536c8857c2f75724ce",
-   "size": 2212556,
-   "url": "files/cda3f2caf58f0067423add43c1c88dcc221a1c8071a76b536c8857c2f75724ce.gz",
-   "download": 2015501
+   "sha256": "6b670685daf533de5c67b7ad65f421a79028b0b3f5ef1d1edbe8273cadd0341b",
+   "size": 49768816,
+   "url": "files/6b670685daf533de5c67b7ad65f421a79028b0b3f5ef1d1edbe8273cadd0341b.gz",
+   "download": 42391555
   }
  ],
  "launcher": {
