@@ -1,12 +1,14 @@
 {
- "version": "0.1.0",
+ "version": "0.2.0",
  "date": "2026-12-22",
  "notes": [
-  "Bäume fällen: Hau Stücke aus dem Stamm, bis er kippt, und trag die Stämme zum Sägewerk",
-  "Schutzzone „Lager Rost“ mit zehn Anfängerkisten, in der dir nichts passiert",
-  "Schrottplatz, Tankstelle und Jägerhütte mit besserer Beute und Zombies"
+  "Behoben: Die Ansicht lässt sich jetzt mit der Maus drehen",
+  "Behoben: Flackern bei mittlerer und hoher Grafik; Schatten sind jetzt abschaltbar",
+  "Basisbau mit B: Fundamente, Wände, Türen, Treppen, Fallen, Truhe und Bett",
+  "Fahrzeuge aus Einzelteilen bauen und fahren",
+  "Hunger, Durst, Beeren und Herstellen im Inventar"
  ],
- "size": 16909753,
+ "size": 27962465,
  "files": [
   {
    "path": "Lizenzen.txt",
@@ -17,17 +19,17 @@
   },
   {
    "path": "ScrapZombies.exe",
-   "sha256": "3cd13d6ef5c6f440ed67bca7f95753992d4d26cb80126f680b15121fa8bb3b56",
-   "size": 43741184,
-   "url": "files/3cd13d6ef5c6f440ed67bca7f95753992d4d26cb80126f680b15121fa8bb3b56.gz",
-   "download": 15721306
+   "sha256": "b7f4316258efbe2831f9ad24400260d3402bde6c09b1acbd4f1fab5c9ceed7f9",
+   "size": 73230336,
+   "url": "files/b7f4316258efbe2831f9ad24400260d3402bde6c09b1acbd4f1fab5c9ceed7f9.gz",
+   "download": 26653885
   },
   {
    "path": "ScrapZombies.pck",
-   "sha256": "696e74cd56e60c9b66caffda1db8b05ea0d26b14804b472a01ae044941a35d5a",
-   "size": 1259068,
-   "url": "files/696e74cd56e60c9b66caffda1db8b05ea0d26b14804b472a01ae044941a35d5a.gz",
-   "download": 1157549
+   "sha256": "5bdc261096573a009ac9a54cd76214f05c9660725e48ee57d54de0b339227da4",
+   "size": 1363580,
+   "url": "files/5bdc261096573a009ac9a54cd76214f05c9660725e48ee57d54de0b339227da4.gz",
+   "download": 1277682
   }
  ],
  "launcher": {
